@@ -1,0 +1,198 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/Action"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasApiCall -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasApiCall"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasInputObject -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasInputObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasOutputObject -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasOutputObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#hasAction -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Action#hasAction"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasAddress -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasAddress"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasDescription"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasFunctionName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasFunctionName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasReturnValue -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasReturnValue"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasTimeStamp -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasTimeStamp"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#isSuccessful -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#isSuccessful"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#Action -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#Action">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasApiCall"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#ApiCall"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasInputObject"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasOutputObject"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasDescription"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasTimeStamp"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#isSuccessful"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco#ApiCall -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ApiCall">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco#ObservableObject -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ObservableObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#Behaviour -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#Behaviour">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Action#hasAction"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#Action"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,1819 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/Action"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasApiCall -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasApiCall"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasInputObject -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasInputObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasOutputObject -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasOutputObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasParameter -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco#hasParameter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#hasAction -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Action#hasAction"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasAddress -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasAddress"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasDescription"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasFunctionName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasFunctionName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasReturnValue -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasReturnValue"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasTimeStamp -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasTimeStamp"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco#isSuccessful -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco#isSuccessful"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#Action -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#Action">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasApiCall"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#ApiCall"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco#ApiCall -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ApiCall">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasFunctionName"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasFunctionName"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasParameter"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco#ApiCallParameter"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasAddress"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco#hasReturnValue"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco#ApiCallParameter -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ApiCallParameter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#EnumerateDisks -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#EnumerateDisks">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetProcessStartupInfo -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetProcessStartupInfo">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetRegistryKeyAttributes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetRegistryKeyAttributes">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetSystemGlobalFlags -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetSystemGlobalFlags">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetSystemHostName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetSystemHostName">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetSystemLocalTime -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetSystemLocalTime">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetSystemTime -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetSystemTime">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetTemporaryFilesDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetTemporaryFilesDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetThreadContext -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetThreadContext">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetThreadUsername -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetThreadUsername">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetUserAttributes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetUserAttributes">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetUsername -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetUsername">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetWindowsDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetWindowsDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#GetWindowsSystemDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#GetWindowsSystemDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ImpersonateProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ImpersonateProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#InvokeUserPrivilege -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#InvokeUserPrivilege">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#JoinIrcChannel -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#JoinIrcChannel">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#KillProces -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#KillProces">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#KillThread -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#KillThread">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#KillWindow -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#KillWindow">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LeaveIrcChannel -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LeaveIrcChannel">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ListenOnPort -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ListenOnPort">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ListenOnSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ListenOnSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LoadAndCallDriver -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LoadAndCallDriver">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LoadDriver -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LoadDriver">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LoadLibrary -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LoadLibrary">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LockFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LockFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#LogonAsUser -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#LogonAsUser">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MapFileIntoProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MapFileIntoProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MapLibraryIntoProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MapLibraryIntoProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ModifyProcessVirtualMemoryProtection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ModifyProcessVirtualMemoryProtection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ModifyRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ModifyRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ModifyRegistryKeyValue -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ModifyRegistryKeyValue">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ModifyServiceConfiguration -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ModifyServiceConfiguration">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MonitorDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MonitorDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MonitorDisk -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MonitorDisk">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MonitorRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MonitorRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MountDisk -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MountDisk">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#MoveFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#MoveFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenCriticalSection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenCriticalSection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenEvent -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenEvent">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenFileMapping -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenFileMapping">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenMutex -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenMutex">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenPort -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenPort">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenSemaphore -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenSemaphore">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#OpenService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#OpenService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#QueueApcInThread -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#QueueApcInThread">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReadFromFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReadFromFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReadFromMailslot -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReadFromMailslot">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReadFromNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReadFromNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReadFromProcessMemory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReadFromProcessMemory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReadRegistryKeyValue -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReadRegistryKeyValue">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReceiveDataOnSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReceiveDataOnSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReceiveHttpResponse -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReceiveHttpResponse">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReceiveIrcPrivateMessage -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReceiveIrcPrivateMessage">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReceiveNetworkPacket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReceiveNetworkPacket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReleaseCriticalSection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReleaseCriticalSection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReleaseMutex -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReleaseMutex">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ReleaseSemaphore -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ReleaseSemaphore">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#RemoveUserFromGroup -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#RemoveUserFromGroup">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#RenameFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#RenameFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ResetEvent -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ResetEvent">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#RevertThreadToSelf -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#RevertThreadToSelf">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendControlCodeToFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendControlCodeToFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendControlCodeToService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendControlCodeToService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendDataOnSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendDataOnSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendDataToAddressOnSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendDataToAddressOnSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendDnsQuery -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendDnsQuery">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendEmailMessage -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendEmailMessage">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendFtpCommand -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendFtpCommand">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpConnectRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpConnectRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpDeleteRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpDeleteRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpGetRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpGetRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpHeadRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpHeadRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpOptionsRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpOptionsRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpPatchRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpPatchRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpPostRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpPostRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpPutRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpPutRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendHttpTraceRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendHttpTraceRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendIcmpRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendIcmpRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendIrcPrivateMessage -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendIrcPrivateMessage">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendNetworkPacket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendNetworkPacket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SendReverseDnsLookup -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SendReverseDnsLookup">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetFileOrDirectoryAttributes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetFileOrDirectoryAttributes">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetIrcNickname -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetIrcNickname">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetNetbiosName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetNetbiosName">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetProcessCurrentDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetProcessCurrentDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetProcessEnvironmentVariable -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetProcessEnvironmentVariable">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetSystemGlobalFlags -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetSystemGlobalFlags">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetSystemHostName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetSystemHostName">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetSystemLocalTime -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetSystemLocalTime">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetSystemTime -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetSystemTime">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SetThreadContext -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SetThreadContext">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ShowWindow -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ShowWindow">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#ShutdownSystem -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#ShutdownSystem">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SleepProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SleepProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#SleepSystem -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#SleepSystem">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#StartService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#StartService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#StopService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#StopService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#UnloadDriver -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#UnloadDriver">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#UnlockFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#UnlockFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#UnmapFileFromProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#UnmapFileFromProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#UnmountDisk -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#UnmountDisk">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#UploadFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#UploadFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#WriteToFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#WriteToFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#WriteToMailslot -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#WriteToMailslot">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#WriteToNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#WriteToNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Action#WriteToProcessMemory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Action#WriteToProcessMemory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AcceptSocketConnection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AcceptSocketConnection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddConnectionToNetworkShare -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddConnectionToNetworkShare">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddNetworkShare -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddNetworkShare">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddScheduledTask -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddScheduledTask">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddSystemCallHook -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddSystemCallHook">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddUser -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddUser">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddUserToGroup -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddUserToGroup">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AddWindowsHook -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AddWindowsHook">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#AllocateProcessVirtualMemory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#AllocateProcessVirtualMemory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#BindAddressToSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#BindAddressToSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CallLibraryFunction -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CallLibraryFunction">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ChangePassword -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ChangePassword">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CheckForKernelDebugger -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CheckForKernelDebugger">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CheckForRemoteDebugger -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CheckForRemoteDebugger">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CloseFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CloseFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ClosePort -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ClosePort">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CloseRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CloseRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CloseSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CloseSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToFtpServer -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToFtpServer">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToIpAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToIpAddress">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToIrcServer -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToIrcServer">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToNetworkShare -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToNetworkShare">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToSocketAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToSocketAddress">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ConnectToUrl -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ConnectToUrl">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CopyFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CopyFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateCriticalSection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateCriticalSection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateDialogBox -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateDialogBox">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateEvent -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateEvent">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateFileAlternateDataStream -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateFileAlternateDataStream">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateFileMapping -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateFileMapping">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateFileSymbolicLink -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateFileSymbolicLink">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateMailslot -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateMailslot">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateMutex -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateMutex">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateProcessAsUser -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateProcessAsUser">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateRegistryKeyValue -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateRegistryKeyValue">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateRemoteThreadInProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateRemoteThreadInProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateSemaphore -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateSemaphore">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateThread -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateThread">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#CreateWindow -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#CreateWindow">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteCriticalSection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteCriticalSection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteEvent -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteEvent">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteMutex -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteMutex">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteNetworkShare -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteNetworkShare">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteRegistryKey -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteRegistryKey">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteRegistryKeyValue -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteRegistryKeyValue">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteSemaphore -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteSemaphore">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DeleteUser -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DeleteUser">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromFtpServer -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromFtpServer">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromIp -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromIp">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromIrcServer -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromIrcServer">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromNamedPipe -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromNamedPipe">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromNetworkShare -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromNetworkShare">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DisconnectFromSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DisconnectFromSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#DownloadFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#DownloadFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateLibraries -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateLibraries">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateNetworkShares -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateNetworkShares">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateProcesses -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateProcesses">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateRegistryKeySubkeys -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateRegistryKeySubkeys">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateRegistryKeyValues -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateRegistryKeyValues">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateServices -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateServices">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateSystemHandles -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateSystemHandles">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateThreads -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateThreads">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateUsers -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateUsers">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#EnumerateWindows -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#EnumerateWindows">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#ExecuteFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#ExecuteFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#FindFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#FindFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#FindWindow -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#FindWindow">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#FlushProcessInstructionCache -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#FlushProcessInstructionCache">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#FreeLibrary -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#FreeLibrary">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#FreeProcessVirtualMemory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#FreeProcessVirtualMemory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetDiskAttributes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetDiskAttributes">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetDiskType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetDiskType">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetElapsedSystemUpTime -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetElapsedSystemUpTime">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetFileOrDirectoryAttributes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetFileOrDirectoryAttributes">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetFunctionAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetFunctionAddress">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetHostByAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetHostByAddress">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetHostByName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetHostByName">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetNetbiosName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetNetbiosName">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetProcessCurrentDirectory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetProcessCurrentDirectory">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/ApiCall#GetProcessEnvironmentVariable -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/ApiCall#GetProcessEnvironmentVariable">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#Action"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

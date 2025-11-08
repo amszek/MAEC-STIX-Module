@@ -1,0 +1,310 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/EmailMessage"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasBcc -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasBcc"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasBodyMultiPart -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasBodyMultiPart"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasCc -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasCc"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasRawEmail -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasRawEmail"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasSender -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasSender"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#isFrom -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#isFrom"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#isTo -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#isTo"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasAdditionalHeaderField -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasAdditionalHeaderField"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasBody -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasBody"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasContentDisposition -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasContentDisposition"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasContentType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasContentType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasDate -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasDate"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasMessageId -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasMessageId"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasReceivedLines -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasReceivedLines"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#hasSubject -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#hasSubject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#isMultipart -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/EmailMessage#isMultipart"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailAddress#EmailAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/EmailAddress#EmailAddress">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#Artifact -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/EmailMessage#Artifact"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#EmailMessage -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/EmailMessage#EmailMessage">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#isMultipart"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#isMultipart"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasBcc"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailAddress#EmailAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasBodyMultiPart"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailMessage#EmailMimeComponentType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasCc"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailAddress#EmailAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasRawEmail"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailMessage#Artifact"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasSender"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailAddress#EmailAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#isFrom"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailAddress#EmailAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#isTo"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/EmailAddress#EmailAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasAdditionalHeaderField"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasBody"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasContentDisposition"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasContentType"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasDate"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasMessageId"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasReceivedLines"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/EmailMessage#hasSubject"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/EmailMessage#EmailMimeComponentType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/EmailMessage#EmailMimeComponentType">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/EmailMessage#EmailMessage"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

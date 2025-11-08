@@ -1,0 +1,139 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/DynamicFeatures"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#hasAction -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/DynamicFeatures#hasAction"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#hasBehaviour -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/DynamicFeatures#hasBehaviour"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#hasNetworkTraffic -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/DynamicFeatures#hasNetworkTraffic"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#usesProcessTree -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/DynamicFeatures#usesProcessTree"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#ObservableObject -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ObservableObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#Action -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#Action"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#Artifact -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#Artifact">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#Behaviour -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#Behaviour"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#DynamicFeatures -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#DynamicFeatures">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#hasAction"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#Action"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#hasBehaviour"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#Behaviour"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#hasNetworkTraffic"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/DynamicFeatures#Artifact"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/DynamicFeatures#NetworkTraffic"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#usesProcessTree"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/DynamicFeatures#ProcessTreeNode"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#NetworkTraffic -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#NetworkTraffic">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/DynamicFeatures#ProcessTreeNode -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/DynamicFeatures#ProcessTreeNode"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

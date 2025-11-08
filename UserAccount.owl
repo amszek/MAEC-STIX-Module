@@ -1,0 +1,299 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/UserAccount"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Mutex#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Mutex#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountCreated -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountCreated"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountExpires -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountExpires"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountFirstLogin -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountFirstLogin"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountLastLogin -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountLastLogin"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasAccountLogin -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasAccountLogin"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasCanEscalatePrivs -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasCanEscalatePrivs"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasCredential -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasCredential"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasCredentialLastChanged -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasCredentialLastChanged"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasDisplayName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasDisplayName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasGid -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasGid"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasGroups -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasGroups"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasHomeDir -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasHomeDir"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasShell -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasShell"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#hasUserId -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#hasUserId"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#isDisabled -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#isDisabled"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#isPrivileged -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#isPrivileged"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#isServiceAccount -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/UserAccount#isServiceAccount"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#AccountType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/UserAccount#AccountType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#UnixAccount -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/UserAccount#UnixAccount">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/UserAccount#UserAccount"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasGid"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasGroups"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasHomeDir"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasShell"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/UserAccount#UserAccount -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/UserAccount#UserAccount">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountType"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/UserAccount#AccountType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountCreated"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountExpires"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountFirstLogin"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountLastLogin"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasAccountLogin"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasCanEscalatePrivs"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasCredential"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasCredentialLastChanged"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasDisplayName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#hasUserId"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#isPrivileged"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/UserAccount#isServiceAccount"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

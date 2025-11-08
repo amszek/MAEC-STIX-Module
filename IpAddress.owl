@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/IpAddress"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#belongsTo -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/IpAddress#belongsTo"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#resolvesTo -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/IpAddress#resolvesTo"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/IpAddress#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#hasValue -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#AutonomousSystem -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/IpAddress#AutonomousSystem"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#IpAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/IpAddress#IpAddress"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#Ipv4Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/IpAddress#Ipv4Address">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/IpAddress#IpAddress"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#belongsTo"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/IpAddress#AutonomousSystem"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#resolvesTo"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/IpAddress#MacAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#Ipv6Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/IpAddress#Ipv6Address">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/IpAddress#IpAddress"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#belongsTo"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/IpAddress#AutonomousSystem"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#resolvesTo"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/IpAddress#MacAddress"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/IpAddress#MacAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/IpAddress#MacAddress">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/IpAddress#hasValue"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

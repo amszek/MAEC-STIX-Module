@@ -1,0 +1,590 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/NetworkTraffic"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#encapsulates -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#encapsulates"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasAddressFamily -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasAddressFamily"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDst -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDst"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDstPayload -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDstPayload"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyData -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyData"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSocketType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSocketType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrc -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrc"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrcPayload -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPayload"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#isEncapsulatedBy -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#isEncapsulatedBy"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Mutex#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Mutex#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDstByteCount -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDstByteCount"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDstFlags -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDstFlags"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDstPackets -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDstPackets"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasDstPort -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasDstPort"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasEndTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasEndTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasIcmpCode -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasIcmpCode"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasIcmpType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasIcmpType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasIpfix -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasIpfix"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyLength -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyLength"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasOptions -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasOptions"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasProtocols -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasProtocols"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasRequestHeader -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasRequestHeader"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasRequestMethod -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasRequestMethod"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasRequestValue -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasRequestValue"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasRequestVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasRequestVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSocketDescriptor -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSocketDescriptor"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSocketHandle -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSocketHandle"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrcByteCount -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrcByteCount"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrcFlags -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrcFlags"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrcPackets -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPackets"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasSrcPort -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPort"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#hasStartTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#hasStartTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#isActive -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#isActive"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#isBlocking -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#isBlocking"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#isListening -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/NetworkTraffic#isListening"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#Artifact -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Artifact"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#DomainName -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#DomainName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#HttpRequest -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#HttpRequest">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyData"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#Artifact"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasMessageBodyLength"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasRequestHeader"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasRequestMethod"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasRequestValue"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasRequestVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#Icmp -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Icmp">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasIcmpCode"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasIcmpType"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#Ipv4Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv4Address"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#Ipv6Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv6Address"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#MacAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#MacAddress"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#NetworkSocket -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#NetworkSocket">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasAddressFamily"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketAddressFamily"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSocketType"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasOptions"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSocketDescriptor"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSocketHandle"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#isBlocking"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#isListening"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketAddressFamily -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketAddressFamily"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#NetworkSocketType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasProtocols"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasProtocols"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#encapsulates"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDst"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#DomainName"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv4Address"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv6Address"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#MacAddress"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDstPayload"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#Artifact"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrc"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#DomainName"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv4Address"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Ipv6Address"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/NetworkTraffic#MacAddress"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPayload"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#Artifact"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#isEncapsulatedBy"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDstByteCount"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDstPackets"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDstPort"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasEndTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasIpfix"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#integer"/>
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string"/>
+                        </owl:unionOf>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrcByteCount"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPackets"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrcPort"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasStartTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#isActive"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/NetworkTraffic#Tcp -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/NetworkTraffic#Tcp">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#NetworkTraffic"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasDstFlags"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/NetworkTraffic#hasSrcFlags"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,1039 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/File"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#contains -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#contains"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasAlternateDataStream -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasAlternateDataStream"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasContent -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasContent"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasFileHeaderHashes -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasFileHeaderHashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasHashes -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasHashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasOptionalHeader -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasOptionalHeader"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasParentDirectory -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasParentDirectory"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasPeType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasPeType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSection -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/File#hasSection"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasAddressOfEntryPoint -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasAddressOfEntryPoint"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasAtime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasAtime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasBaseOfCode -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasBaseOfCode"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasBaseOfData -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasBaseOfData"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasBitsPerPixel -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasBitsPerPixel"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasCharacteristics -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasCharacteristics"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasCheckSum -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasCheckSum"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasComment -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasComment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasCtime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasCtime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasDllCharacteristics -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasDllCharacteristics"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasDocumentInfo -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasDocumentInfo"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasEntropy -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasEntropy"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasExifTags -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasExifTags"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasFileAlignment -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasFileAlignment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasImageBase -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasImageBase"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasImageHeight -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasImageHeight"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasImageWidth -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasImageWidth"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasImphash -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasImphash"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasLoaderFlags -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasLoaderFlags"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMachine -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMachine"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMagic -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMagic"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMagicNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMagicNumber"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMajorImageVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMajorImageVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMajorLinkerVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMajorLinkerVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMajorOsVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMajorOsVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMajorSubsystemVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMajorSubsystemVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMimeType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMimeType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMinorImageVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMinorImageVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMinorLinkerVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMinorLinkerVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMinorOsVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMinorOsVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMinorSubsystemVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMinorSubsystemVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasMtime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasMtime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasNameEnc -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasNameEnc"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasNumberOfRvaAndSizes -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasNumberOfRvaAndSizes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasNumberOfSection -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasNumberOfSection"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasNumberOfSymbols -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasNumberOfSymbols"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasPdfId0 -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasPdfId0"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasPdfId1 -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasPdfId1"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasPointerToSymbolTable -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasPointerToSymbolTable"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSectionAlignment -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSectionAlignment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSid -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSid"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSize -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSize"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfCode -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfCode"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfHeaders -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfHeaders"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfHeapCommit -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfHeapCommit"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfHeapReserve -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfHeapReserve"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfImage -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfImage"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfInitializedData -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfInitializedData"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfOptionalHeader -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfOptionalHeader"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfStackCommit -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfStackCommit"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfStackReserve -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfStackReserve"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSizeOfUnInitializedData -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSizeOfUnInitializedData"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasSubsystem -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasSubsystem"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasTimeDateStamp -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasTimeDateStamp"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#hasWin32VersionValue -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#hasWin32VersionValue"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#isOptimized -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/File#isOptimized"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#AlternateDataStream -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#AlternateDataStream">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#NTFSFile"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#ArchiveFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#ArchiveFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#File"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#contains"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="https://orbis-security.com/maeco/File#Directory"/>
+                                    <rdf:Description rdf:about="https://orbis-security.com/maeco/File#File"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#contains"/>
+                        <owl:allValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="https://orbis-security.com/maeco/File#Directory"/>
+                                    <rdf:Description rdf:about="https://orbis-security.com/maeco/File#File"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:allValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasComment"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#Artifact -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#Artifact"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#Directory -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#Directory"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#File -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#File">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#contains"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/File#File"/>
+                            <rdf:Description rdf:about="https://orbis-security.com/maeco/File#IpAddress"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasContent"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#Artifact"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasHashes"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#Hashes"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasParentDirectory"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#Directory"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasAtime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasCtime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMagicNumber"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMimeType"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMtime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasNameEnc"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSize"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#Hashes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#Hashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#IpAddress -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#IpAddress"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#Ipv4Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#Ipv4Address">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#IpAddress"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#Ipv6Address -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#Ipv6Address">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#IpAddress"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#NTFSFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#NTFSFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#File"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasAlternateDataStream"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#AlternateDataStream"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSid"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#PDFFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#PDFFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#File"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasDocumentInfo"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasPdfId0"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasPdfId1"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#isOptimized"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#RasterImageFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#RasterImageFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#File"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasBitsPerPixel"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasExifTags"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#integer"/>
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string"/>
+                        </owl:unionOf>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasImageHeight"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasImageWidth"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#WindowsPEBinaryFile -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#WindowsPEBinaryFile">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#File"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasPeType"/>
+                        <owl:someValuesFrom rdf:resource="https://orbis-security.com/maeco/File#WindowsPeBinaryType"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasPeType"/>
+                        <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#WindowsPeBinaryType"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasFileHeaderHashes"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#Hashes"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasOptionalHeader"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#WindowsPEOptionalHeader"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSection"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/File#WindowsPESection"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasCharacteristics"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasImphash"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMachine"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasNumberOfSection"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasNumberOfSymbols"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasPointerToSymbolTable"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfOptionalHeader"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasTimeDateStamp"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#WindowsPEOptionalHeader -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#WindowsPEOptionalHeader">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#WindowsPEBinaryFile"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasAddressOfEntryPoint"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasBaseOfCode"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasBaseOfData"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasCheckSum"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasDllCharacteristics"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasFileAlignment"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasImageBase"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasLoaderFlags"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMagic"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMajorImageVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMajorLinkerVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMajorOsVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMajorSubsystemVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMinorImageVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMinorLinkerVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMinorOsVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasMinorSubsystemVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasNumberOfRvaAndSizes"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSectionAlignment"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfCode"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfHeaders"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfHeapCommit"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfHeapReserve"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfImage"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfInitializedData"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfStackCommit"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfStackReserve"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSizeOfUnInitializedData"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasSubsystem"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasWin32VersionValue"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#WindowsPESection -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#WindowsPESection">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/File#WindowsPEBinaryFile"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/File#hasEntropy"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/File#WindowsPeBinaryType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/File#WindowsPeBinaryType"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

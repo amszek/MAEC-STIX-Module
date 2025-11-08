@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/Artifact"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasEncryptionAlgorithm -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasEncryptionAlgorithm"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasDecryptionKey -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasDecryptionKey"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasHashes -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasHashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasMimeType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasMimeType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasPayLoadBin -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasPayLoadBin"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#hasUrl -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Artifact#hasUrl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#Artifact -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Artifact#Artifact">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasEncryptionAlgorithm"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Artifact#EncryptionAlgorithm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasDecryptionKey"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasHashes"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasMimeType"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasPayLoadBin"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Artifact#hasUrl"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Artifact#EncryptionAlgorithm -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Artifact#EncryptionAlgorithm"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

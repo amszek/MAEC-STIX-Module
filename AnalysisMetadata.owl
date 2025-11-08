@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/AnalysisMetadata"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasAnalysisEnvironment -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasAnalysisEnvironment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasAnalysisType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasAnalysisType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasConclusion -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasConclusion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasTool -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasTool"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasAnalyst -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasAnalyst"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasComment -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasComment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasConfidence -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasConfidence"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasDescription"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasEndTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasEndTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasLastUpdateTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasLastUpdateTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#hasStartTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#hasStartTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#isAutomated -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#isAutomated"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#ObservableObject -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ObservableObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#AnalysisConclusion -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisConclusion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#AnalysisEnvironment -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisEnvironment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#AnalysisMetadata -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisMetadata">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#isAutomated"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#isAutomated"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasAnalysisType"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasConclusion"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisConclusion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasTool"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#Software"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasAnalyst"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasComment"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasConfidence"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasEndTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasLastUpdateTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/AnalysisMetadata#hasStartTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#AnalysisType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#AnalysisType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/AnalysisMetadata#Software -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/AnalysisMetadata#Software">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

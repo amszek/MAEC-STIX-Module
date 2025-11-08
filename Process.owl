@@ -1,0 +1,445 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/Process"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasChild -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasChild"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasCreatorUser -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasCreatorUser"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasImage -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasImage"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasIntegrityLevel -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasIntegrityLevel"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasOpenedConnection -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasOpenedConnection"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasParent -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasParent"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasServiceDll -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasServiceDll"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasServiceStatus -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasServiceStatus"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasServiceType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasServiceType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasStartType -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/Process#hasStartType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Mutex#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Mutex#hasType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasAslrEnabled -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasAslrEnabled"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasCommandLine -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasCommandLine"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasCreatedTime -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasCreatedTime"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasCwd -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasCwd"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasDepEnabled -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasDepEnabled"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasDescription"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasDisplayName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasDisplayName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasEnvironmentVariables -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasEnvironmentVariables"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasGroupName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasGroupName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasOwnerSid -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasOwnerSid"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasPid -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasPid"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasPriority -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasPriority"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasServiceName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasServiceName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasStartUpInfo -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasStartUpInfo"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#hasWindowTitle -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#hasWindowTitle"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#isHidden -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Process#isHidden"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#File -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#File"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#NetworkTraffic -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#NetworkTraffic"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#Process -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#Process">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasChild"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasCreatorUser"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#UserAccount"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasImage"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#File"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasOpenedConnection"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#NetworkTraffic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasParent"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasCommandLine"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasCreatedTime"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasCwd"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasEnvironmentVariables"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasPid"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#isHidden"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#UserAccount -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#UserAccount"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsIntegrityLevel -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsIntegrityLevel"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsProcess -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsProcess">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/Process#Process"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasIntegrityLevel"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#WindowsIntegrityLevel"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasAslrEnabled"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasDepEnabled"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasOwnerSid"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasPriority"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasStartUpInfo"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasWindowTitle"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsService -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsService">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/Process#Process"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasServiceDll"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#File"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasServiceStatus"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#WindowsServiceStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasServiceType"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#WindowsServiceType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasStartType"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/Process#WindowsServiceStartType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasDescription"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasDisplayName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasGroupName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Process#hasServiceName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsServiceStartType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsServiceStartType"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsServiceStatus -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsServiceStatus"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Process#WindowsServiceType -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/Process#WindowsServiceType"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,144 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/StaticFeatures"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#hasCertificate -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/StaticFeatures#hasCertificate"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#hasConfigurationParameter -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/StaticFeatures#hasConfigurationParameter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#hasFileHeader -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/StaticFeatures#hasFileHeader"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#hasObfuscationMethod -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/StaticFeatures#hasObfuscationMethod"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#usesDevelopmentEnvironment -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/StaticFeatures#usesDevelopmentEnvironment"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco#ObservableObject -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco#ObservableObject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#BinaryObfuscation -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#BinaryObfuscation"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#File -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#File">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#MalwareConfigurationParameter -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#MalwareConfigurationParameter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#MalwareDevelopmentEnvironment -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#MalwareDevelopmentEnvironment"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#StaticFeatures -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#StaticFeatures">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/StaticFeatures#hasCertificate"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/StaticFeatures#X509Certificate"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/StaticFeatures#hasConfigurationParameter"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/StaticFeatures#MalwareConfigurationParameter"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/StaticFeatures#hasFileHeader"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/StaticFeatures#File"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/StaticFeatures#hasObfuscationMethod"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/StaticFeatures#BinaryObfuscation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/StaticFeatures#usesDevelopmentEnvironment"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/StaticFeatures#MalwareDevelopmentEnvironment"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/StaticFeatures#X509Certificate -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/StaticFeatures#X509Certificate">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco#ObservableObject"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

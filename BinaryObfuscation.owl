@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/BinaryObfuscation"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasEncryptionAlgorithm -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasEncryptionAlgorithm"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasMethod -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasMethod"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasLayeredOrder -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasLayeredOrder"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasPackerEntryPoint -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerEntryPoint"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasPackerName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasPackerSignature -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerSignature"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#hasPackerVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerVersion"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscation -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscation">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasMethod"/>
+                        <owl:someValuesFrom rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscationMethod"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasMethod"/>
+                        <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscationMethod"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasEncryptionAlgorithm"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#EncryptionAlgorithm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasLayeredOrder"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerEntryPoint"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerSignature"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/BinaryObfuscation#hasPackerVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscationMethod -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#BinaryObfuscationMethod"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/BinaryObfuscation#EncryptionAlgorithm -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/BinaryObfuscation#EncryptionAlgorithm"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
