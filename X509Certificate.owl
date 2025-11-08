@@ -1,0 +1,437 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://orbis-security.com/maeco#"
+     xml:base="https://orbis-security.com/maeco"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://orbis-security.com/maeco/%20X509Certificate"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasHashes -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasHashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasX509V3Extensions -->
+
+    <owl:ObjectProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasX509V3Extensions"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasAuthorityKeyIdentifier -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasAuthorityKeyIdentifier"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasBasicConstraints -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasBasicConstraints"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasCertificatePolicies -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasCertificatePolicies"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasCrlDistributionPoints -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasCrlDistributionPoints"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasExtendedKeyUsage -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasExtendedKeyUsage"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasInhibitAnyPolicy -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasInhibitAnyPolicy"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasIssuer -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasIssuer"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasIssuerAlternativeName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasIssuerAlternativeName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasKeyUsage -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasKeyUsage"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasNameConstraints -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasNameConstraints"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasPolicyConstraints -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasPolicyConstraints"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasPolicyMappings -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasPolicyMappings"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotAfter -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotAfter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotBefore -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotBefore"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSerialNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSerialNumber"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSignatureAlgorithm -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSignatureAlgorithm"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubject -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubject"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectAlternativeName -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectAlternativeName"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectDirectoryAttributes -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectDirectoryAttributes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectKeyIdentifier -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectKeyIdentifier"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyAlgorithm -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyAlgorithm"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyExponent -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyExponent"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyModulus -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyModulus"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotAfter -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotAfter"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotBefore -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotBefore"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#hasVersion -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#hasVersion"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#isSelfSigned -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/%20X509Certificate#isSelfSigned"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/Mutex#hasType -->
+
+    <owl:DatatypeProperty rdf:about="https://orbis-security.com/maeco/Mutex#hasType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#Hashes -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/%20X509Certificate#Hashes"/>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#X509Certificate -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/%20X509Certificate#X509Certificate">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://orbis-security.com/maeco/Mutex#hasType"/>
+                        <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasHashes"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#Hashes"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasX509V3Extensions"/>
+                <owl:allValuesFrom rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#X509V3Extensions"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasIssuer"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSerialNumber"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSignatureAlgorithm"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubject"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyAlgorithm"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyExponent"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectPublicKeyModulus"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotAfter"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasValidityNotBefore"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasVersion"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#isSelfSigned"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://orbis-security.com/maeco/%20X509Certificate#X509V3Extensions -->
+
+    <owl:Class rdf:about="https://orbis-security.com/maeco/%20X509Certificate#X509V3Extensions">
+        <rdfs:subClassOf rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#X509Certificate"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasAuthorityKeyIdentifier"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasBasicConstraints"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasCertificatePolicies"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasCrlDistributionPoints"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasExtendedKeyUsage"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasInhibitAnyPolicy"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasIssuerAlternativeName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasKeyUsage"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasNameConstraints"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasPolicyConstraints"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasPolicyMappings"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotAfter"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasPrivateKeyUsagePeriodNotBefore"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectAlternativeName"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectDirectoryAttributes"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://orbis-security.com/maeco/%20X509Certificate#hasSubjectKeyIdentifier"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
